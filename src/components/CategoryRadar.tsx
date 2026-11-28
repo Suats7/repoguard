@@ -16,9 +16,9 @@ export function CategoryRadar({ categories }: CategoryRadarProps) {
     categories.find((c) => c.id === id)
   );
 
-  const cx = 120;
+  const cx = 148;
   const cy = 110;
-  const maxR = 68;
+  const maxR = 64;
   // Top, Right, Bottom, Left axes
   const angles = [-Math.PI / 2, 0, Math.PI / 2, Math.PI];
 
@@ -38,9 +38,9 @@ export function CategoryRadar({ categories }: CategoryRadarProps) {
   return (
     <div className="flex flex-col items-center">
       <svg
-        width="240"
+        width="296"
         height="220"
-        viewBox="0 0 240 220"
+        viewBox="0 0 296 220"
         role="img"
         aria-label="4 kategoride depo sağlık dağılım grafiği"
         className="max-w-full"
